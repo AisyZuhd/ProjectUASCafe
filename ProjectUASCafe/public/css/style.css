@@ -1,0 +1,205 @@
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* CSS VARIABLES - THEME CONFIGURATION */
+:root {
+    /* Color Palette - Premium Coffee/Cafe Theme */
+    --primary: #6F4E37;
+    /* Coffee Brown */
+    --primary-dark: #4A3423;
+    /* Dark Roast */
+    --accent: #D4A373;
+    /* Latte / Gold */
+    --sky-blue: #0dcaf0;
+    /* Sky Blue (Info Color) */
+    --sky-blue-dark: #0aa2c0;
+    /* Darker Sky Blue for Hover */
+    --bg-light: #FAF9F6;
+    /* Off White / Cream */
+    --bg-white: #FFFFFF;
+    --text-dark: #2C2C2C;
+    --text-muted: #6c757d;
+
+    /* Shadows & Effects */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 8px 16px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.12);
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --transition: all 0.3s ease;
+}
+
+/* GLOBAL RESET & TYPOGRAPHY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 700;
+    color: var(--primary-dark);
+}
+
+/* NAVBAR CUSTOMIZATION */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    /* Glass effect base */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: var(--shadow-sm);
+    padding: 1rem 0;
+    transition: var(--transition);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: var(--primary) !important;
+    letter-spacing: -0.5px;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--text-dark) !important;
+    padding: 0.5rem 1rem !important;
+    border-radius: 50px;
+    transition: var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary) !important;
+    background-color: rgba(111, 78, 55, 0.1);
+    /* Light coffee tint */
+    transform: translateY(-2px);
+}
+
+/* BUTTONS */
+.btn {
+    border-radius: 50px;
+    padding: 0.6rem 1.5rem;
+    font-weight: 600;
+    transition: var(--transition);
+    text-transform: capitalize;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(111, 78, 55, 0.3);
+}
+
+.btn-outline-primary {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary);
+    color: white;
+}
+
+/* OVERRIDE SUCCESS (GREEN) WITH SKY BLUE */
+.btn-success {
+    background-color: var(--sky-blue) !important;
+    border-color: var(--sky-blue) !important;
+    color: white !important;
+}
+
+.btn-success:hover {
+    background-color: var(--sky-blue-dark) !important;
+    border-color: var(--sky-blue-dark) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(13, 202, 240, 0.3);
+}
+
+.text-success {
+    color: var(--sky-blue-dark) !important;
+}
+
+.bg-success {
+    background-color: var(--sky-blue) !important;
+    color: white !important;
+}
+
+/* Override Borders & Alerts */
+.border-success {
+    border-color: var(--sky-blue) !important;
+}
+
+.alert-success {
+    background-color: rgba(13, 202, 240, 0.1) !important;
+    border-color: rgba(13, 202, 240, 0.2) !important;
+    color: var(--sky-blue-dark) !important;
+}
+
+/* CARDS - MINIMALIST HOVER DESIGN */
+.card {
+    border: none;
+    border-radius: var(--radius-lg);
+    background: var(--bg-white);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-img-top {
+    transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+    /* Zoom effect on image */
+}
+
+/* UTILITIES */
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.bg-primary {
+    background-color: var(--primary) !important;
+}
+
+/* ANIMATIONS */
+@keyframes fadeInSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-up {
+    animation: fadeInSlideUp 0.8s ease forwards;
+}
+
+/* RESPONSIVE TABLE */
+.table-responsive {
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    background: white;
+    padding: 1rem;
+}
